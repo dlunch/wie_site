@@ -6,3 +6,16 @@ markdown: kramdown
 exclude:
   - docs
   - tests
+  - AGENTS.md
+  - README.md
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: ko
+  - scope:
+      path: "en"
+    values:
+      lang: en

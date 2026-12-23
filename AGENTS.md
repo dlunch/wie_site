@@ -24,4 +24,6 @@ No tests or linting configured.
 - `_layouts/default.html` - Base template with meta tags, analytics
 - `_includes/header.html`, `footer.html` - Site chrome
 - `css/style.css` - All styles, mobile breakpoint at 768px
-- Content pages: `index.md`, `faq.md`, `compatibility.md`
+- Content pages: `index.md`, `faq.md`, `compatibility.md` are front matter wrappers; page bodies live in `_includes/`
+- `en/` - English wrappers of the same pages; page language comes from `defaults` in `_config.yml`
+- `_data/translations.yml` - All visible text per language, read as `site.data.translations[page.lang]`

@@ -115,7 +115,7 @@ body {
 }
 
 /* Language setting */
-.language-setting:not([hidden]) {
+.language-setting {
   display: flex;
   align-items: center;
   gap: 0.5rem;

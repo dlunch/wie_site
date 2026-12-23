@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://wie-site.dlunch.net/sitemap.xml

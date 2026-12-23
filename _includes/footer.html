@@ -9,8 +9,7 @@
           <a
             href="#"
             class="footer-email"
-            aria-label="{{ site.data.translations.ko.footer_email }}"
-            data-i18n-aria-label="footer_email"
+            aria-label="{{ site.data.translations[page.lang].footer_email }}"
             onclick="this.href='mai'+'lto:'+'wie'+'@'+'dlun'+'.ch';return true;"
           ><i class="fas fa-envelope" aria-hidden="true"></i></a>
         </p>
@@ -20,8 +19,8 @@
     <hr class="footer-divider" />
 
     <div class="footer-disclaimer">
-      <p data-i18n-html="footer_legal">{{ site.data.translations.ko.footer_legal }}</p>
-      <p class="warning-text" data-i18n-html="footer_warning">{{ site.data.translations.ko.footer_warning }}</p>
+      <p>{{ site.data.translations[page.lang].footer_legal }}</p>
+      <p class="warning-text">{{ site.data.translations[page.lang].footer_warning }}</p>
     </div>
   </div>
 </footer>

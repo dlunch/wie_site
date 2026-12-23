@@ -1,5 +1,9 @@
 en:
-  description: "A web-based WIPI / SKVM emulator for legacy mobile software"
+  root: "/en"
+  language_name: "English"
+  description: "A web-based WIPI / SKVM / J2ME emulator that runs 2000s feature phone games right in your browser"
+  compatibility_description: "WIPI and SKVM feature phone games tested on the WIE emulator and their compatibility status"
+  faq_description: "Frequently asked questions about the WIE emulator: supported games, game files, saves, and mobile support"
   locale: "en_US"
   home_title: "WIE - Web-based WIPI/SKVM Emulator"
   faq_title: "FAQ"
@@ -61,7 +65,11 @@ en:
   footer_warning: "This website and its associated repositories <u>do not host, distribute, or link to illegal game files.</u> All game screenshots shown belong to their respective copyright holders and are used solely to demonstrate compatibility."
   footer_email: "Email"
 ko:
-  description: "레거시 모바일 소프트웨어를 위한 웹 기반 WIPI / SKVM 에뮬레이터"
+  root: ""
+  language_name: "한국어"
+  description: "2000년대 피처폰 게임을 웹 브라우저에서 바로 실행하는 WIPI(위피) / SKVM / J2ME 에뮬레이터"
+  compatibility_description: "WIE 에뮬레이터에서 실행을 확인한 WIPI, SKVM 피처폰 게임 목록과 지원 상태"
+  faq_description: "WIE 에뮬레이터의 지원 게임, 게임 파일, 저장, 모바일 사용에 대한 자주 묻는 질문"
   locale: "ko_KR"
   home_title: "WIE - 웹 기반 WIPI/SKVM 에뮬레이터"
   faq_title: "FAQ"
