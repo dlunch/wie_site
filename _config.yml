@@ -10,10 +10,6 @@ exclude:
   - README.md
 plugins:
   - jekyll-sitemap
-collections:
-  apps:
-    output: true
-    permalink: /apps/:name.html
 defaults:
   - scope:
       path: ""
@@ -24,7 +20,7 @@ defaults:
     values:
       lang: en
   - scope:
-      type: apps
+      path: "apps"
     values:
       layout: app
       title_key: app_title

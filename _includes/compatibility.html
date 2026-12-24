@@ -13,7 +13,7 @@
           </tr>
         </thead>
         <tbody>
-          {%- assign apps = site.apps | sort: 'title' %}
+          {%- assign apps = site.pages | where: 'layout', 'app' | sort: 'title' %}
           {%- for app in apps %}
           {%- for version in app.versions %}
           <tr{% if app.lang == page.lang %} class="row-link" onclick="location.href = '{{ app.url }}'"{% endif %}>
