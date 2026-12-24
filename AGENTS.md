@@ -23,7 +23,8 @@ No tests or linting configured.
 ## Structure
 - `_layouts/default.html` - Base template with meta tags, analytics
 - `_includes/header.html`, `footer.html` - Site chrome
-- `css/style.css` - All styles, mobile breakpoint at 768px
+- `css/style.css` - All styles, mobile breakpoint at 768px; the header also adapts at 1024px and 560px
 - Content pages: `index.md`, `faq.md`, `compatibility.md` are front matter wrappers; page bodies live in `_includes/`
+- `_apps/` - One Korean-only page per compatible app (collection `apps`, layout `_layouts/app.html`, screenshots in `images/apps/`); `_includes/compatibility.html` lists them
 - `en/` - English wrappers of the same pages; page language comes from `defaults` in `_config.yml`
 - `_data/translations.yml` - All visible text per language, read as `site.data.translations[page.lang]`

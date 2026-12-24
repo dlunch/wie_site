@@ -1,8 +1,8 @@
-{%- assign title = site.data.translations[page.lang][page.title_key] -%}
+{%- assign title = site.data.translations[page.lang][page.title_key] | replace: ':title', page.title -%}
 {%- unless page.title_key == 'home_title' -%}
 {%- assign title = title | append: ' - ' | append: site.data.translations[page.lang].home_title -%}
 {%- endunless -%}
-{%- assign description = site.data.translations[page.lang][page.description_key] | default: site.data.translations[page.lang].description -%}
+{%- assign description = site.data.translations[page.lang][page.description_key] | default: site.data.translations[page.lang].description | replace: ':title', page.title -%}
 {%- assign path = page.url | remove_first: site.data.translations[page.lang].root -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}">
@@ -23,9 +23,11 @@
     <meta name="twitter:title" content="{{ title | escape }}" />
     <meta name="twitter:description" content="{{ description | escape }}" />
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    {%- unless page.single_language %}
     {%- for language in site.data.translations %}
     <link rel="alternate" hreflang="{{ language[0] }}" href="{{ language[1].root | append: path | absolute_url }}" />
     {%- endfor %}
+    {%- endunless %}
 
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link

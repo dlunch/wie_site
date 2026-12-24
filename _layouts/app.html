@@ -1,0 +1,48 @@
+---
+layout: default
+---
+<div class="section section-features">
+  <div class="inner">
+    <h2 class="section-title"><i class="fas fa-gamepad" aria-hidden="true"></i> <span>{{ page.title }}</span></h2>
+    <p class="section-subtitle">{{ site.data.translations[page.lang].app_intro | replace: ':title', page.title }}</p>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>{{ site.data.translations[page.lang].table_carrier }}</th>
+            <th>Id</th>
+            <th>Api</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for version in page.versions %}
+          <tr>
+            <td>{{ version.carrier }}</td>
+            <td>{{ version.id }}</td>
+            <td>{{ version.api }}</td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    {%- if page.screenshots %}
+    <div class="screens-grid-wrapper">
+      <div class="screens-grid app-screenshots">
+        {%- for screenshot in page.screenshots %}
+        <img src="/images/apps/{{ screenshot }}" alt="{{ site.data.translations[page.lang].app_screenshot | replace: ':title', page.title }} {{ forloop.index }}" class="screenshot" />
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endif %}
+    {{ content }}
+    <div class="app-guide">
+      <h3>{{ site.data.translations[page.lang].faq_files_question }}</h3>
+      <p>{{ site.data.translations[page.lang].faq_files_answer }}</p>
+      <h3>{{ site.data.translations[page.lang].faq_source_question }}</h3>
+      <p>{{ site.data.translations[page.lang].faq_source_answer }}</p>
+    </div>
+    <div class="hero-buttons">
+      <a href="https://wie.dlunch.net" target="_blank" rel="noopener noreferrer" class="btn"><i class="fas fa-play" aria-hidden="true"></i> <span>{{ site.data.translations[page.lang].home_try }}</span></a>
+    </div>
+  </div>
+</div>

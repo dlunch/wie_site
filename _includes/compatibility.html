@@ -1,0 +1,31 @@
+<div class="section section-features">
+  <div class="inner">
+    <h2 class="section-title"><i class="fas fa-list-check" aria-hidden="true"></i> <span>{{ site.data.translations[page.lang].compatibility_title }}</span></h2>
+    <p class="section-subtitle">{{ site.data.translations[page.lang].compatibility_intro }}</p>
+    <div class="table-container compatibility-table">
+      <table>
+        <thead>
+          <tr>
+            <th>{{ site.data.translations[page.lang].table_carrier }}</th>
+            <th>Id</th>
+            <th>Api</th>
+            <th>{{ site.data.translations[page.lang].table_name }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- assign apps = site.apps | sort: 'title' %}
+          {%- for app in apps %}
+          {%- for version in app.versions %}
+          <tr{% if app.lang == page.lang %} class="row-link" onclick="location.href = '{{ app.url }}'"{% endif %}>
+            <td>{{ version.carrier }}</td>
+            <td>{{ version.id }}</td>
+            <td>{{ version.api }}</td>
+            <td>{% if app.lang == page.lang %}<a href="{{ app.url }}">{{ app.title }}</a>{% else %}{{ app.title }}{% endif %}</td>
+          </tr>
+          {%- endfor %}
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

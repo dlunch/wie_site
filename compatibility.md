@@ -6,4 +6,4 @@ description_key: compatibility_description
 permalink: /compatibility.html
 ---
 
-{% include compatibility.md %}
+{% include compatibility.html %}

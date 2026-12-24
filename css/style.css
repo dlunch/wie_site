@@ -37,8 +37,14 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
+  /* Equal side columns keep .inner aligned with the page content while the language setting sits at the window edge */
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1100px) 1fr;
+  align-items: center;
 }
 .site-header .inner {
+  grid-column: 2;
+  width: 100%;
   display: flex;
   align-items: center;
   gap: 1.5rem;
@@ -63,9 +69,10 @@ body {
   text-decoration: none;
 }
 .main-nav {
-  margin-left: auto;
+  flex: 1;
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: center;
   gap: 0.5rem;
 }
@@ -81,6 +88,7 @@ body {
   color: var(--accent);
   background: rgba(99, 102, 241, 0.08);
 }
+.btn-try,
 .btn-github,
 .btn-bug-report,
 .btn-sponsor {
@@ -99,12 +107,21 @@ body {
   gap: 0.4rem;
   transition: all 0.2s ease;
 }
+.btn-try:hover,
 .btn-github:hover,
 .btn-bug-report:hover,
 .btn-sponsor:hover {
   background: linear-gradient(135deg, var(--accent-dark), #fdba74);
   transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+.btn-try {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff !important;
+  -webkit-text-fill-color: #fff;
+}
+.main-nav .btn-try:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
 }
 .btn-sponsor {
   background: linear-gradient(135deg, #ea4aaa, #f78fb3);
@@ -116,10 +133,12 @@ body {
 
 /* Language setting */
 .language-setting {
+  grid-column: 3;
+  justify-self: end;
+  padding-right: 1rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  margin-left: auto;
   font-size: 0.85rem;
 }
 .language-setting select {
@@ -367,26 +386,23 @@ body {
   margin-top: 0;
 }
 
-/* Status badges */
-.status-playable {
-  display: inline-block;
-  padding: 0.25rem 0.75rem;
-  background: linear-gradient(135deg, #10b981, #059669);
-  color: white;
-  border-radius: 20px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  white-space: nowrap;
+/* App pages */
+.row-link {
+  cursor: pointer;
 }
-.status-partial {
-  display: inline-block;
-  padding: 0.25rem 0.75rem;
-  background: linear-gradient(135deg, #f59e0b, #d97706);
-  color: white;
-  border-radius: 20px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  white-space: nowrap;
+.row-link a {
+  color: inherit;
+  text-decoration: none;
+}
+.app-guide {
+  margin: 2rem 0;
+}
+/* Native-size captures: scaling small pixel art blurs it */
+.app-screenshots .screenshot {
+  width: auto;
+  max-width: 100%;
+  max-height: none;
+  justify-self: center;
 }
 
 /* Screenshots Section */
@@ -543,6 +559,16 @@ body {
 }
 
 /* Responsive */
+/* Below this width the labelled header buttons no longer fit on one row */
+@media (max-width: 1024px) {
+  .btn-try span,
+  .btn-github span,
+  .btn-bug-report span,
+  .btn-sponsor span {
+    display: none;
+  }
+}
+
 @media (max-width: 768px) {
   .site-header .inner {
     gap: 0.5rem;
@@ -559,16 +585,12 @@ body {
     padding: 0.4rem 0.5rem;
     font-size: 0.85rem;
   }
+  .btn-try,
   .btn-github,
   .btn-bug-report,
   .btn-sponsor {
     padding: 0.4rem 0.5rem;
     font-size: 0.85rem;
-  }
-  .btn-github span,
-  .btn-bug-report span,
-  .btn-sponsor span {
-    display: none;
   }
   .hero {
     padding: 3rem 1rem;
@@ -604,19 +626,35 @@ body {
     font-size: 0.85rem;
   }
   /* 모바일에서 Id, Api 컬럼 숨기기 (2번째, 3번째 컬럼) */
-  .content table th:nth-child(2),
-  .content table td:nth-child(2),
-  .content table th:nth-child(3),
-  .content table td:nth-child(3) {
+  .compatibility-table th:nth-child(2),
+  .compatibility-table td:nth-child(2),
+  .compatibility-table th:nth-child(3),
+  .compatibility-table td:nth-child(3) {
     display: none;
-  }
-  .status-playable,
-  .status-partial {
-    padding: 0.15rem 0.5rem;
-    font-size: 0.75rem;
   }
   .footer-col-wrapper {
     flex-direction: column;
     text-align: center;
+  }
+}
+
+/* Phones cannot fit the header on one row: the language setting shares the brand's row and the nav takes the next */
+@media (max-width: 560px) {
+  .site-header {
+    grid-template-columns: 1fr auto;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+  }
+  .site-header .inner {
+    display: contents;
+  }
+  .main-nav {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+  .language-setting {
+    grid-column: 2;
+    grid-row: 1;
+    padding-right: 0;
   }
 }
