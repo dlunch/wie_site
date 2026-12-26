@@ -107,7 +107,7 @@
 - title: "놈3"
   versions:
     - carrier: LGT
-      api: WIPI/C
+      api: WIPI/Java
   screenshots:
     - "놈3-1.png"
     - "놈3-2.png"
@@ -478,7 +478,7 @@
       id: "PD004489"
       api: WIPI/C
     - carrier: LGT
-      api: WIPI/C
+      api: WIPI/Java
   screenshots:
     - "붕어빵타이쿤3-1.png"
     - "붕어빵타이쿤3-2.png"
@@ -521,7 +521,7 @@
       id: "PD003753"
       api: WIPI/C
     - carrier: LGT
-      api: WIPI/C
+      api: WIPI/Java
   screenshots:
     - "슈퍼액션히어로-1.png"
 - title: "슈퍼액션히어로3"
@@ -792,7 +792,7 @@
   versions:
     - carrier: LGT
       id: "PD147468"
-      api: WIPI/Java
+      api: WIPI/C
   screenshots:
     - "제노니아3-1.png"
     - "제노니아3-2.png"
@@ -1056,7 +1056,9 @@
       id: "PD003931"
       api: WIPI/Java
     - carrier: LGT
-      api: WIPI/C
+      api: WIPI/Java
+  screenshots:
+    - "현영맞고2006-1.png"
 - title: "화장빨인생"
   versions:
     - carrier: KTF
