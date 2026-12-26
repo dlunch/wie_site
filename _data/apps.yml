@@ -1003,6 +1003,9 @@
     - carrier: KTF
       id: "PD002150"
       api: WIPI/C
+  screenshots:
+    - "페노아전기2-1.png"
+    - "페노아전기2-2.png"
 - title: "프리스톤테일"
   versions:
     - carrier: SKT
@@ -1033,6 +1036,9 @@
     - carrier: KTF
       id: "PD004976"
       api: WIPI/Java
+  screenshots:
+    - "피자타이쿤2-1.png"
+    - "피자타이쿤2-2.png"
 - title: "하베스트타이쿤"
   versions:
     - carrier: KTF
@@ -1059,6 +1065,7 @@
       api: WIPI/Java
   screenshots:
     - "현영맞고2006-1.png"
+    - "현영맞고2006-2.png"
 - title: "화장빨인생"
   versions:
     - carrier: KTF
