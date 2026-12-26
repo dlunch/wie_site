@@ -199,6 +199,8 @@
       api: SKVM
   screenshots:
     - "동급생-1.png"
+    - "동급생-2.png"
+    - "동급생-3.png"
 - title: "동전쌓기2006"
   versions:
     - carrier: KTF
