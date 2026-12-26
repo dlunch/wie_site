@@ -67,6 +67,9 @@
     - carrier: KTF
       id: "PD004762"
       api: WIPI/C
+  screenshots:
+    - "게임팩25-1.png"
+    - "게임팩25-2.png"
 - title: "광란의 수족관"
   versions:
     - carrier: KTF
@@ -89,6 +92,9 @@
     - carrier: SKT
       id: "0054479220"
       api: SKVM
+  screenshots:
+    - "노리타이쿤-1.png"
+    - "노리타이쿤-2.png"
 - title: "놈2"
   versions:
     - carrier: KTF
@@ -102,6 +108,9 @@
   versions:
     - carrier: LGT
       api: WIPI/C
+  screenshots:
+    - "놈3-1.png"
+    - "놈3-2.png"
 - title: "놈ZERO"
   versions:
     - carrier: LGT
@@ -116,6 +125,9 @@
     - carrier: KTF
       id: "PD004207"
       api: WIPI/Java
+  screenshots:
+    - "다이어트타이쿤-1.png"
+    - "다이어트타이쿤-2.png"
 - title: "다크사이드스토리M"
   versions:
     - carrier: KTF
@@ -154,11 +166,17 @@
     - carrier: KTF
       id: "PD005237"
       api: WIPI/C
+  screenshots:
+    - "던전앤파이터-거너편-1.png"
+    - "던전앤파이터-거너편-2.png"
 - title: "던전앤파이터 격투가편"
   versions:
     - carrier: KTF
       id: "PD006079"
       api: WIPI/Java
+  screenshots:
+    - "던전앤파이터-격투가편-1.png"
+    - "던전앤파이터-격투가편-2.png"
 - title: "던전앤파이터 귀검사편"
   versions:
     - carrier: KTF
@@ -179,6 +197,9 @@
   versions:
     - carrier: SKT
       api: SKVM
+  screenshots:
+    - "동급생-1.png"
+    - "동급생-2.png"
 - title: "동전쌓기2006"
   versions:
     - carrier: KTF
@@ -193,6 +214,9 @@
     - carrier: KTF
       id: "PD003066"
       api: WIPI/Java
+  screenshots:
+    - "드래곤나이트-EX-1.png"
+    - "드래곤나이트-EX-2.png"
 - title: "디지캐럿RPG"
   versions:
     - carrier: LGT
@@ -221,6 +245,9 @@
     - carrier: KTF
       id: "PD004875"
       api: WIPI/Java
+  screenshots:
+    - "라이덴3-1.png"
+    - "라이덴3-2.png"
 - title: "라테일"
   versions:
     - carrier: LGT
@@ -247,6 +274,9 @@
     - carrier: KTF
       id: "PD006539"
       api: WIPI/C
+  screenshots:
+    - "리듬스타-1.png"
+    - "리듬스타-2.png"
 - title: "리듬스타2"
   versions:
     - carrier: LGT
@@ -259,6 +289,8 @@
     - carrier: KTF
       id: "PD002038"
       api: WIPI/Java
+  screenshots:
+    - "마스터오브소드2-1.png"
 - title: "마스터오브소드3"
   versions:
     - carrier: KTF
@@ -270,7 +302,6 @@
     - "마스터오브소드3-1.png"
     - "마스터오브소드3-2.png"
     - "마스터오브소드3-3.png"
-    - "마스터오브소드3-4.png"
 - title: "메르헨전기"
   versions:
     - carrier: KTF
@@ -319,7 +350,6 @@
     - "메이플스토리-전사편-1.png"
     - "메이플스토리-전사편-2.png"
     - "메이플스토리-전사편-3.png"
-    - "메이플스토리-전사편-4.png"
 - title: "메이플스토리2007"
   versions:
     - carrier: KTF
@@ -328,6 +358,9 @@
     - carrier: LGT
       id: "PD090234"
       api: WIPI/Java
+  screenshots:
+    - "메이플스토리2007-1.png"
+    - "메이플스토리2007-2.png"
 - title: "메탈슬러그"
   versions:
     - carrier: SKT
@@ -338,16 +371,23 @@
     - carrier: SKT
       id: "0048632371"
       api: SKVM
+  screenshots:
+    - "문명-1.png"
 - title: "물가에돌튕기기2"
   versions:
     - carrier: KTF
       id: "PD002385"
       api: WIPI/Java
+  screenshots:
+    - "물가에돌튕기기2-1.png"
 - title: "물가에돌튕기기3"
   versions:
     - carrier: KTF
       id: "PD005691"
       api: WIPI/C
+  screenshots:
+    - "물가에돌튕기기3-1.png"
+    - "물가에돌튕기기3-2.png"
 - title: "뮤직팩토리"
   versions:
     - carrier: LGT
@@ -357,11 +397,17 @@
     - carrier: KTF
       id: "PD002246"
       api: WIPI/C
+  screenshots:
+    - "미니게임천국-1.png"
+    - "미니게임천국-2.png"
 - title: "미니게임천국2"
   versions:
     - carrier: KTF
       id: "PD004335"
       api: WIPI/C
+  screenshots:
+    - "미니게임천국2-1.png"
+    - "미니게임천국2-2.png"
 - title: "미니게임천국4"
   versions:
     - carrier: KTF
@@ -370,11 +416,17 @@
     - carrier: LGT
       id: "PD129364"
       api: WIPI/C
+  screenshots:
+    - "미니게임천국4-1.png"
+    - "미니게임천국4-2.png"
 - title: "미니동화 TING"
   versions:
     - carrier: SKT
       id: "0054927090"
       api: SKVM
+  screenshots:
+    - "미니동화-TING-1.png"
+    - "미니동화-TING-2.png"
 - title: "반지의제왕3"
   versions:
     - carrier: KTF
@@ -388,16 +440,25 @@
     - carrier: KTF
       id: "PD002264"
       api: WIPI/Java
+  screenshots:
+    - "보글보글-1.png"
+    - "보글보글-2.png"
 - title: "보글보글2"
   versions:
     - carrier: KTF
       id: "PD004756"
       api: WIPI/Java
+  screenshots:
+    - "보글보글2-1.png"
+    - "보글보글2-2.png"
 - title: "부루마불2005"
   versions:
     - carrier: SKT
       id: "0050094764"
       api: SKVM
+  screenshots:
+    - "부루마불2005-1.png"
+    - "부루마불2005-2.png"
 - title: "붉은보석"
   versions:
     - carrier: LGT
@@ -414,6 +475,9 @@
       api: WIPI/C
     - carrier: LGT
       api: WIPI/C
+  screenshots:
+    - "붕어빵타이쿤3-1.png"
+    - "붕어빵타이쿤3-2.png"
 - title: "블레이드마스터3"
   versions:
     - carrier: LGT
@@ -424,11 +488,17 @@
     - carrier: LGT
       id: "PD132706"
       api: WIPI/C
+  screenshots:
+    - "블레이드마스터4-1.png"
+    - "블레이드마스터4-2.png"
 - title: "생과일타이쿤 파이널"
   versions:
     - carrier: KTF
       id: "PD005924"
       api: WIPI/Java
+  screenshots:
+    - "생과일타이쿤-파이널-1.png"
+    - "생과일타이쿤-파이널-2.png"
 - title: "서울타이쿤2"
   versions:
     - carrier: KTF
@@ -445,6 +515,8 @@
       api: WIPI/C
     - carrier: LGT
       api: WIPI/C
+  screenshots:
+    - "슈퍼액션히어로-1.png"
 - title: "슈퍼액션히어로3"
   versions:
     - carrier: LGT
@@ -455,6 +527,9 @@
     - carrier: KTF
       id: "PD002819"
       api: WIPI/Java
+  screenshots:
+    - "스도쿠-1.png"
+    - "스도쿠-2.png"
 - title: "신시티"
   versions:
     - carrier: KTF
@@ -467,6 +542,9 @@
     - carrier: KTF
       id: "PD004895"
       api: WIPI/Java
+  screenshots:
+    - "심시티-1.png"
+    - "심시티-2.png"
 - title: "아르덴전기"
   versions:
     - carrier: KTF
@@ -477,6 +555,9 @@
     - carrier: KTF
       id: "PD006737"
       api: WIPI/Java
+  screenshots:
+    - "아스팔트4-1.png"
+    - "아스팔트4-2.png"
 - title: "액션퍼즐패밀리"
   versions:
     - carrier: KTF
@@ -487,11 +568,17 @@
     - carrier: KTF
       id: "PD004904"
       api: WIPI/C
+  screenshots:
+    - "액션히어로3D-1.png"
+    - "액션히어로3D-2.png"
 - title: "어스토니시아 EP1"
   versions:
     - carrier: KTF
       id: "PD001990"
       api: WIPI/Java
+  screenshots:
+    - "어스토니시아-EP1-1.png"
+    - "어스토니시아-EP1-2.png"
 - title: "어스토니시아 EP2"
   versions:
     - carrier: KTF
@@ -502,6 +589,8 @@
     - carrier: KTF
       id: "PD002530"
       api: WIPI/Java
+  screenshots:
+    - "어스토니시아-EP3-1.png"
 - title: "어스토니시아 스토리"
   versions:
     - carrier: SKT
@@ -524,6 +613,9 @@
     - carrier: KTF
       id: "PD004582"
       api: WIPI/C
+  screenshots:
+    - "에픽크로니클PE-1.png"
+    - "에픽크로니클PE-2.png"
 - title: "영웅모바일 귀령천마"
   versions:
     - carrier: SKT
@@ -553,6 +645,9 @@
     - carrier: SKT
       id: "0056194389"
       api: SKVM
+  screenshots:
+    - "영웅서기2-1.png"
+    - "영웅서기2-2.png"
 - title: "영웅서기3"
   versions:
     - carrier: KTF
@@ -586,6 +681,9 @@
     - carrier: KTF
       id: "PD004460"
       api: WIPI/Java
+  screenshots:
+    - "영웅전설3-하얀마녀-1.png"
+    - "영웅전설3-하얀마녀-2.png"
 - title: "영웅전설4 주홍물방울"
   versions:
     - carrier: KTF
@@ -606,6 +704,9 @@
     - carrier: SKT
       id: "0056713355"
       api: SKVM
+  screenshots:
+    - "우뇌-트레이닝-1.png"
+    - "우뇌-트레이닝-2.png"
 - title: "이노티아 연대기"
   versions:
     - carrier: KTF
@@ -625,6 +726,7 @@
       api: SKVM
   screenshots:
     - "이터널사가-1.png"
+    - "이터널사가-2.png"
 - title: "이터널사가3"
   versions:
     - carrier: LGT
